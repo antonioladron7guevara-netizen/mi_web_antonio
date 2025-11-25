@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contacto - Antonio Jesús Amigo Ladrón de Guevara</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/logo.svg" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="Logo" class="logo" />
+        <span>Mi Proyecto Web — Antonio Jesús Amigo Ladrón de Guevara</span>
+      </a>
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="mainNav">☰</button>
+      <nav id="mainNav" class="main-nav" role="navigation">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Sobre mí</a></li>
+          <li><a href="services.html">Servicios</a></li>
+          <li><a href="contact.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <h1>Contacto — Antonio Jesús Amigo Ladrón de Guevara</h1>
+    <p>Rellena el formulario y te contestaré (esto es una demo: el formulario tiene validación pero no envía correos).</p>
+
+    <form id="contactForm" novalidate>
+      <label for="name">Nombre</label>
+      <input id="name" name="name" type="text" required minlength="2" />
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required />
+
+      <label for="message">Mensaje</label>
+      <textarea id="message" name="message" rows="6" required minlength="10"></textarea>
+
+      <button type="submit" class="btn">Enviar</button>
+      <p id="formMessage" class="small" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Antonio Jesús Amigo Ladrón de Guevara.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
